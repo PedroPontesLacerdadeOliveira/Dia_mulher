@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Verificação</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+   
+<h2>Digite seu sexo:</h2>
+
+<input type="text" id="sexo" placeholder="Homem ou Mulher">
+<button onclick="verificar()">Verificar</button>
+
+</div>
+
+<script>
+function verificar() {
+    let sexo = document.getElementById("sexo").value.toLowerCase().trim();
+    if (sexo === "mulher") {
+        // redireciona
+        window.location.href = "mulher.html";
+    } else if (sexo === "homem") {
+        alert("Erro: não permitido.");
+        
+    } else {
+        alert("Digite apenas 'homem' ou 'mulher' por favor.");
+    }
+}
+</script>
+
+</body>
+</html>
